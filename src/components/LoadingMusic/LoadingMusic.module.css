@@ -1,0 +1,32 @@
+.music-loading {
+    border-radius: 15px;
+    width: 500px;
+}
+
+.load {
+    margin-top: 30px;
+    position: relative;
+    width: 75px;
+    top: 95%;
+    left: 45%;
+}
+
+.music__head {
+    position: relative;
+    height: 500px;
+    width: 500px;
+    border-radius: 15px;
+    background-size: cover; 
+    background-position: center;
+    border-bottom: 1px solid black;
+    animation: glow 2s alternate-reverse infinite;
+}
+
+.music__title {
+    position: relative;
+    font-size: 25px;
+    top: 88%;
+    left: 5px;
+    width: 300px;
+
+}

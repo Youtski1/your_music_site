@@ -1,0 +1,29 @@
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    gap: 10px;
+}
+
+.active {
+    color: rgb(141, 85, 85);
+}
+
+.music-icon {
+    width: 60px;
+    height: 60px;
+}
+
+.navigatuin_btn {
+    text-decoration: none;
+    color: rgb(175, 173, 173);
+    font-size: 25px;
+}
+
+.content {
+
+}
+
+
+

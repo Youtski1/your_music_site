@@ -1,0 +1,34 @@
+.playlist_preview {
+    position: relative;
+    cursor: pointer;
+    width: 250px;
+    height: 250px;
+    font-size: 25px;
+    border: none;
+    transition: 1s;
+}
+
+.musics_preview {
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-size: cover; 
+    background-position: center;
+    border-radius: 30px;
+    transition: 1s;
+}
+
+.playlist_title {
+    position: absolute;
+    width: 200px;
+    height: 50px;
+    top: 79%;
+}
+
+.playlist_preview:hover {
+    transform: scale(1.05);
+}
+
+.settings {
+    position: absolute;;
+}

@@ -1,0 +1,160 @@
+.music__trak {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 300px;
+    height: 10px;
+    background: #333;               
+    border-radius: 3px;
+    outline: none;
+    overflow: hidden;               
+    cursor: pointer;
+    position: relative;
+}
+
+.music__trak::-webkit-slider-runnable-track {
+    -webkit-appearance: none;
+    background: transparent;
+    height: 6px;
+}
+
+
+.music__trak::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 30px;
+    height: 18px;
+    background: #f2622d;
+    border-radius: 50%;             
+    border: none;
+    margin-top: -6px;                
+    cursor: pointer;
+    
+    box-shadow: calc(-100vmax - 18px) 0 0 100vmax #f2622d;
+}
+
+
+.music__trak::-moz-range-track {
+    height: 9px;
+    background: #333;
+    border-radius: 3px;
+}
+
+.music__trak::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #f2622d;
+    border-radius: 50%;
+    border: none;
+    box-shadow: calc(-100vmax - 18px) 0 0 100vmax #f2622d;
+}
+
+
+.music {
+    border-radius: 15px;
+    width: 500px;
+    font-size: 25px;
+    transition: 1s;
+}
+
+.music__control {
+    position: relative;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.music__head {
+    position: relative;
+    height: 500px;
+    width: 500px;
+    border-radius: 15px;
+    background-size: cover; 
+    background-position: center;
+    border-bottom: 1px solid black;
+    animation: glow 2s alternate-reverse infinite;
+}
+
+.music__title {
+    position: relative;
+    top: 88%;
+    left: 5px;
+    width: 300px;
+
+}
+
+.music__button {
+    width: 50px;
+    height: 45px;
+    background: none;
+    border: none;
+    background-size: cover;
+    background-image: url('../../../public/pause.png');
+}
+
+
+.music__button-infinity {
+    cursor: pointer;
+    transform: scale(0.9);
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    width: 100px;
+    height: 50px;
+    border: none;
+    top: -20%;
+    left: 75%;
+    background: none;
+    background-size: cover;
+}
+
+
+.music__button:hover {
+    cursor: pointer;
+}
+
+.music__duration {
+    color: rgb(233, 231, 231);
+    display: flex;
+}
+
+
+@media (max-width: 768px) {
+    .music {
+        width: 300px;
+        font-size: 30px;
+    }
+    .music__button {
+        width: 40px;
+        height: 35px;
+    }
+    .music__trak {
+        width: 200px;
+    }
+    .music__duration {
+        font-size: 16px;
+    }
+    .music__head {
+        width: 300px;
+        height: 300px;
+    }
+    .music__title {
+        width: 200px;
+        font-size: 30px;
+    }
+    .music__button-infinity {
+        transform: scale(0.8);
+        top: -50%;
+        left: 70%;
+    }
+  }
+
+@keyframes glow {
+    0% {
+        box-shadow: none
+    }
+    100% {
+        box-shadow: rgba(228, 227, 227, 0.1) 0px 10px 16px, rgba(185, 185, 185, 0.1) 0px 8px 24px, rgba(235, 235, 236, 0.1) 0px 16px 56px;
+    }
+}

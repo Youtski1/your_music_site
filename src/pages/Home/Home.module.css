@@ -1,0 +1,15 @@
+.musics {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    flex-wrap: wrap;
+    gap: 30px
+}
+
+
+
+@media (max-width: 768px) {
+    .musics {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+  }

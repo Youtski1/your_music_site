@@ -1,0 +1,38 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background: linear-gradient(100deg, #202d3c,#000305,#000000,#02000f);
+  background-size: cover;
+  background: no-repeat;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+  max-width: 1400px;
+  margin: 0 auto;
+  margin-top: 50px;
+  
+}
+
+
+@media (max-width: 768px) {
+  body {
+    margin-top: 60px;
+    margin-left: 5%;
+    margin-top: 50px;
+    max-width: 100%;
+  }
+  h1 {
+    font-size: 30px;
+  }
+}
+

@@ -1,0 +1,21 @@
+.play_lists {
+    display: grid;
+    grid-template-columns:  repeat(5, 1fr);;
+    gap: 30px;
+}
+
+
+.button-add {
+    cursor: pointer;
+    width: 250px;
+    height: 250px;
+    font-size: 150px;
+    background-color: rgba(66, 66, 66, 0.7);
+    border-radius: 30px;
+    border: none;
+    transition: 1s;
+}
+
+.button-add:hover {
+    transform: scale(1.05);
+}

@@ -1,0 +1,102 @@
+.form {
+    margin-top: 50px;
+}
+
+.form__body {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.form__head {
+    display: flex;
+    align-items: center;
+}
+
+.input__musics {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    margin-left: auto;
+    width: 570px;
+
+}
+
+.add_play-list {
+    background: url('../../../public/plus.png');
+    width: 70px;
+    border: none;
+    height: 70px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.1s;
+}
+
+.add_play-list:active {
+    transform: scale(0.8);
+}
+
+.play-list__musics {
+    position: relative;
+    left: -30px;
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(2, 280px);
+    gap: 20px;
+    padding: 30px;
+    max-height: 530px;
+    background-color: rgb(17, 17, 17);
+    border-radius: 30px;
+    overflow: scroll;
+    scrollbar-width: none;
+    overflow-x: hidden;
+}
+
+
+.musics {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 250px);
+    gap: 20px;
+    max-height: 500px;
+    padding: 30px;
+    border-bottom: 1px solid white;
+    background-color: rgb(17, 17, 17);
+    border-radius: 30px;
+    overflow: scroll;
+    transition: 1s;
+    scrollbar-width: none;
+    overflow-x: hidden;
+}
+
+.invalid {
+    border: 1px solid red;
+}
+
+
+.title_playlist {
+    background: none;
+    border: none;
+    border-bottom: 1px solid white;
+    width: 500px;
+    height: 50px;
+    transition: 1s;
+    font-size: 50px;
+}
+
+.title_playlist.invalid {
+    border-bottom: 1px solid rgb(160, 7, 7);
+}
+
+.section__title {
+    margin: 0;
+    background: none;
+    border: none;
+    font-size: 40px;    
+    transition: 1s;
+}
+
+.music:hover {
+    color: wheat;
+}

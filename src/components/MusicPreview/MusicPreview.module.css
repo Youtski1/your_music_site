@@ -1,0 +1,44 @@
+.music_preview {
+    position: relative;
+    text-decoration: none;
+    width: 250px;
+}
+
+.music_title {
+    position: relative;
+    top: 83%;
+    font-size: 20px;
+    width: 200px;
+
+}
+
+
+.preview {
+    border-radius: 15px;
+    height: 250px;
+    width: 250px;
+    background-position: center;
+    background-size: cover; 
+    background-position: center;
+    transition: 2s;
+}
+
+
+.preview:hover {
+    transform: scale(1.1);
+    box-shadow: rgba(122, 122, 122, 0.1) 0px 4px 16px, rgba(185, 185, 185, 0.1) 0px 8px 24px, rgba(235, 235, 236, 0.1) 0px 16px 56px;
+}
+
+@media (max-width: 768px) {
+    .music_preview {
+        width: 150px;
+    }
+    .preview{
+        width: 150px;
+        height: 150px;
+    }
+    .music_title {
+        width: 150px;
+        top: 80%;
+    }
+  }

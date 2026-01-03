@@ -1,0 +1,24 @@
+.wrapper {
+    position: absolute;
+    background-color: rgba(14, 13, 13, 0.7) ;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.title {
+    margin: 5px;
+    position: relative;
+    white-space: nowrap;
+    color: rgb(243, 242, 242);
+    
+}
+
+
+@media (max-width: 768px) {
+    .wrapper {
+        width: 200px;
+    }
+    .title {
+        font-size: 16px;
+    }
+  }
